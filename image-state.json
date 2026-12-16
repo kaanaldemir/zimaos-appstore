@@ -24,12 +24,12 @@
     }
   },
   "com.kaanaldemir.shinobi": {
-    "identity": "dd1141ee11cdb89202cec87e97d623b5db8a347002794a22398ecf9d9b477891",
-    "version": "1.0.1795897510",
-    "update_at": "2026-11-28",
+    "identity": "a9153f10001f078b85f2cd09e9c942d553de3bbb8cdb6fd355827efd1ea4108c",
+    "version": "1.0.1797410681",
+    "update_at": "2026-12-16",
     "images": {
       "shinobi": "sha256:6f4eb195d036a8975cb1865f6d27f7b9fbd2ec371efcdd9318c220786dd823b7",
-      "database": "sha256:aed943ea1f5904cc600bc1459fb25fe09b1a4cf76b6c1ef9a65af57a8b9f1738"
+      "database": "sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71"
     }
   },
   "com.kaanaldemir.headplane": {
